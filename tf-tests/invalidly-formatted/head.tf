@@ -3,7 +3,7 @@ terraform {
   required_providers {
     http = {
       source = "hashicorp/aws"
-      version = "6.74.0"
+      version = "6.75.0"
     }
   }
 }
